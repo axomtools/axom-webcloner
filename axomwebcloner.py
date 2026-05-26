@@ -278,7 +278,7 @@ def startserver(files, mainfile, port):
 
 def main():
     print('=' * 55)
-    print('   WEB CLONE TOOL - PREVIEW + DOWNLOAD (NO DIR LISTING)')
+    print('   WEB CLONE TOOL - PREVIEW + DOWNLOAD ʙʏ ᴀxᴏᴍ')
     print('=' * 55)
     url = input('\nEnter website URL: ').strip()
     if not url:
