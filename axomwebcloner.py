@@ -1,4 +1,3 @@
-#!/usr/bin/env python3
 import sys
 import os
 import urllib.request
@@ -151,7 +150,7 @@ class ultimaterewriter(HTMLParser):
         self.result = []
     def handle_starttag(self, tag, attrs):
         newattrs = []
-        for name, value in attrs:
+        for name, value in attrs: 
             if tag == 'link' and name == 'href' and value in self.assetmap:
                 newattrs.append((name, self.assetmap[value]))
             elif tag == 'script' and name == 'src' and value in self.assetmap:
@@ -346,9 +345,9 @@ def startserver(files, mainfile, port):
         httpd.serve_forever()
 
 def main():
-    print('=' * 55)
+    print('-' * 55)
     print('   web cloner by axom')
-    print('=' * 55)
+    print('-' * 55)
     url = input('\nenter website url: ').strip()
     if not url:
         print('no url entered.')
